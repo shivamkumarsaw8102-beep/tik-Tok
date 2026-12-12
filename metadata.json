@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe",
+  "description": "Clean tactile Tic Tac Toe game featuring vs Bot mode (Easy, Medium, Unbeatable), 2-player local mode, animated ink strokes, streaks, and sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
